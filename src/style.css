@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; */
+
+/* Clase para resaltar un elemento seleccionado */
+.selected {
+  @apply bg-blue-200 text-blue-800 font-semibold;
+}
